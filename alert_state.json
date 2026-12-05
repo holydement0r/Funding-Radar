@@ -1,0 +1,14 @@
+{
+ "XMR:extended:hyperliquid": {
+  "net_apr": 1.1360583146666667,
+  "alerted_at": 1796460538
+ },
+ "ZEC:hyperliquid:pacifica": {
+  "net_apr": 0.10926334095238094,
+  "alerted_at": 1796460538
+ },
+ "ETH:dydx:extended": {
+  "net_apr": 0.1702807665505226,
+  "alerted_at": 1796431262
+ }
+}
