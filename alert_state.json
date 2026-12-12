@@ -1,0 +1,14 @@
+{
+ "XMR:extended:hyperliquid": {
+  "net_apr": 1.8297679706666667,
+  "alerted_at": 1797049548
+ },
+ "BNB:extended:pacifica": {
+  "net_apr": 0.5854363619047619,
+  "alerted_at": 1797049548
+ },
+ "LIT:hyperliquid:extended": {
+  "net_apr": 0.12264632666666665,
+  "alerted_at": 1797049548
+ }
+}
