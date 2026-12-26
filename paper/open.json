@@ -1,0 +1,211 @@
+[
+ {
+  "symbol": "XMR",
+  "long_venue": "extended",
+  "short_venue": "hyperliquid",
+  "entry_ts": 1796460537,
+  "predicted_net_apr": 1.1360583146666667,
+  "round_trip_fees": 0.0014,
+  "accumulated_return": 0.008120767663888888,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "ZEC",
+  "long_venue": "hyperliquid",
+  "short_venue": "pacifica",
+  "entry_ts": 1796460537,
+  "predicted_net_apr": 0.10926334095238094,
+  "round_trip_fees": 0.0017000000000000001,
+  "accumulated_return": -0.0003165090435555555,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "BTC",
+  "long_venue": "dydx",
+  "short_venue": "extended",
+  "entry_ts": 1796492829,
+  "predicted_net_apr": 0.08780857142857143,
+  "round_trip_fees": 0.0015,
+  "accumulated_return": -0.003789860938771959,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "SOL",
+  "long_venue": "dydx",
+  "short_venue": "extended",
+  "entry_ts": 1796492829,
+  "predicted_net_apr": 0.08081920972644378,
+  "round_trip_fees": 0.0015,
+  "accumulated_return": 0.005663354491457487,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "SOL",
+  "long_venue": "pacifica",
+  "short_venue": "extended",
+  "entry_ts": 1796572391,
+  "predicted_net_apr": 0.09128476190476192,
+  "round_trip_fees": 0.0013,
+  "accumulated_return": 0.0058992686111111105,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "BTC",
+  "long_venue": "dydx",
+  "short_venue": "hyperliquid",
+  "entry_ts": 1796781627,
+  "predicted_net_apr": 0.0587108763173528,
+  "round_trip_fees": 0.0019,
+  "accumulated_return": -0.005754677250494181,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "BNB",
+  "long_venue": "extended",
+  "short_venue": "pacifica",
+  "entry_ts": 1797049548,
+  "predicted_net_apr": 0.5854363619047619,
+  "round_trip_fees": 0.0013,
+  "accumulated_return": 0.0009980719138888894,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "LIT",
+  "long_venue": "hyperliquid",
+  "short_venue": "extended",
+  "entry_ts": 1797049548,
+  "predicted_net_apr": 0.12264632666666665,
+  "round_trip_fees": 0.0014,
+  "accumulated_return": 0.0025538305629166677,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "BNB",
+  "long_venue": "hyperliquid",
+  "short_venue": "extended",
+  "entry_ts": 1797105470,
+  "predicted_net_apr": 0.10380531866666666,
+  "round_trip_fees": 0.0014,
+  "accumulated_return": -0.00016188145830555567,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "SOL",
+  "long_venue": "hyperliquid",
+  "short_venue": "extended",
+  "entry_ts": 1797105470,
+  "predicted_net_apr": 0.09734569466666666,
+  "round_trip_fees": 0.0014,
+  "accumulated_return": 0.0015682610228888887,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "HYPE",
+  "long_venue": "pacifica",
+  "short_venue": "extended",
+  "entry_ts": 1797397782,
+  "predicted_net_apr": 0.015948761904761903,
+  "round_trip_fees": 0.0013,
+  "accumulated_return": 0.00041675814444444434,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "HYPE",
+  "long_venue": "hyperliquid",
+  "short_venue": "extended",
+  "entry_ts": 1797437665,
+  "predicted_net_apr": 0.1468309346666667,
+  "round_trip_fees": 0.0014,
+  "accumulated_return": 0.000293910547611111,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "BTC",
+  "long_venue": "paradex",
+  "short_venue": "extended",
+  "entry_ts": 1797437665,
+  "predicted_net_apr": 0.1319720554445238,
+  "round_trip_fees": 0.0005,
+  "accumulated_return": 0.00030800271354083323,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "BTC",
+  "long_venue": "paradex",
+  "short_venue": "dydx",
+  "entry_ts": 1797541113,
+  "predicted_net_apr": 0.05183362444073727,
+  "round_trip_fees": 0.001,
+  "accumulated_return": 0.0036709886329808076,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "BTC",
+  "long_venue": "paradex",
+  "short_venue": "pacifica",
+  "entry_ts": 1797616127,
+  "predicted_net_apr": 0.030300058317738097,
+  "round_trip_fees": 0.0008,
+  "accumulated_return": -2.7972703316909746e-05,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "PAXG",
+  "long_venue": "pacifica",
+  "short_venue": "hyperliquid",
+  "entry_ts": 1797616127,
+  "predicted_net_apr": 0.006166389952380943,
+  "round_trip_fees": 0.0017000000000000001,
+  "accumulated_return": -0.0006338654323888889,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "XRP",
+  "long_venue": "hyperliquid",
+  "short_venue": "extended",
+  "entry_ts": 1797952451,
+  "predicted_net_apr": 0.028732600466666675,
+  "round_trip_fees": 0.0014,
+  "accumulated_return": 0.0008514352729166667,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "BTC",
+  "long_venue": "hyperliquid",
+  "short_venue": "dydx",
+  "entry_ts": 1798059973,
+  "predicted_net_apr": 0.18215584546588826,
+  "round_trip_fees": 0.0019,
+  "accumulated_return": 0.0007948020336535208,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ },
+ {
+  "symbol": "BTC",
+  "long_venue": "pacifica",
+  "short_venue": "dydx",
+  "entry_ts": 1798215408,
+  "predicted_net_apr": 0.2662563351531101,
+  "round_trip_fees": 0.0018,
+  "accumulated_return": 3.471021090535142e-07,
+  "last_update_ts": 1798271153,
+  "version": "v2"
+ }
+]
