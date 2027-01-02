@@ -1,0 +1,18 @@
+{
+ "XTEN:extended:hyperliquid": {
+  "net_apr": 0.5270195884166666,
+  "alerted_at": 1798868714
+ },
+ "XRP:hyperliquid:extended": {
+  "net_apr": 0.11530725341666666,
+  "alerted_at": 1798868714
+ },
+ "ETH:dydx:extended": {
+  "net_apr": 0.10102064818094901,
+  "alerted_at": 1798847897
+ },
+ "XAU:extended:pacifica": {
+  "net_apr": 0.11489588190476194,
+  "alerted_at": 1798798042
+ }
+}
